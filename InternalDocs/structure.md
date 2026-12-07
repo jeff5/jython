@@ -73,10 +73,10 @@ tests/
 
 ### Python Standard Library
 
-We re-use as much as possible of the Python Standard Library (the "stdlib"),
+We reuse as much as possible of the Python Standard Library (the "stdlib"),
 but in many cases we need a modified version of a library module for Jython.
 
-Modules we re-use without modification are in `lib-python/2.7`.
+Modules we reuse without modification are in `lib-python/2.7`.
 These have been copied from CPython **and are never modified intentionally**.
 They haven't all been copied from the same (patch) version of CPython.
 And it appears some *have* been modified since they were retrieved,

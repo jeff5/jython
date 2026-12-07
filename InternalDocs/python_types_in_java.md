@@ -26,7 +26,7 @@ The second field, base, indicates the base type this type extends.
 It must be another Java class that's likewise
 been annotated with `@ExposedType` and sets up the type hierarchy in Python.
 If unspecified,
-it's assumed that this type extends from the base newstyle Python type, object.
+it's assumed that this type extends from the base new style Python type, object.
 Unlike classes defined in Python code,
 types defined in Java can only use single inheritance.
 The third, `isBaseType`,
@@ -141,7 +141,7 @@ primitive
     if the method takes a Java primitive
    (`boolean`, `byte`, `short`, `char`, `int`, `long`, `float` or `double`)
    in the default's position, the string will be parsed using
-   the primtive type's Java wrapper (e.g. `java.lang.Boolean` for `boolean`).
+   the primitive type's Java wrapper (e.g. `java.lang.Boolean` for `boolean`).
 
 The final field on `@ExposedMethod` is type.
 This field takes one of three `MethodType` enums.
@@ -216,9 +216,9 @@ In the more complex form, `@ExposedNew` must be applied to a static method
 that takes the arguments `PyNewWrapper new_, boolean init, PyType subtype,
 PyObject[] args, String[] keywords`.
 In this case,
-the method has full responsibility for creating and initting the object
+the method has full responsibility for creating and initialising the object
 and will be invoked for every subtype of this exposed type.
-Essentially it's for object instantation
+Essentially it's for object instantiation
 that must be called for every instance of that object.
 See `PyInteger.int_new` for an example of this type of `@ExposedNew`.
 
