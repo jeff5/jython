@@ -94,7 +94,7 @@ class ReplCompiler implements AutoCloseable {
          * marshal module by hand.
          */
         this.marshal = new MarshalModule();
-        marshal.exec();
+        this.marshal.exec();
 
         /*
          * Run the script from a file, not with -c: on Windows, Java does
